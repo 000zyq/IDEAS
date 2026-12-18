@@ -6,4 +6,8 @@
 
 [既然 AI 是任务的执行者，为什么它在会议上没有提问权？](./001-AI会议参与者.md)
 
+## 002 · 持续自我进化的 AI 公司
+
+[给 AI 一万元，九十天后它能靠自己活下去吗？](./002-self-evolving-ai-company.md)
+
 欢迎在 [Issues](https://github.com/000zyq/IDEAS/issues) 分享你的经历、提出反例，或一起讨论怎么验证这些想法。
